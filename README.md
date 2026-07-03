@@ -233,10 +233,10 @@ EchoChamber requires:
 echochamber/
 ├── index.html              # Entry point; unlock overlay, header, main layout
 ├── package.json            # Vite + project metadata
+├── public/
+│   └── audio/              # Ambient track files (optional; fallback synthesis ensures functionality)
 ├── src/
-│   ├── assets/
-│   │   ├── style.css       # Responsive, minimalist UI styles
-│   │   └── audio/          # Ambient track files (optional; fallback synthesis ensures functionality)
+│   ├── style.css           # Responsive, minimalist UI styles
 │   └── scripts/
 │       ├── app.js          # Orchestrator; DOM construction & event delegation
 │       ├── audioEngine.js  # Web Audio graph, synthesis, effects
