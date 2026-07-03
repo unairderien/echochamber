@@ -12,6 +12,12 @@ The design philosophy centers on what matters for ambient music: subtle, smooth 
 
 ---
 
+## Live Demo
+
+Experience EchoChamber now: **[https://echochamber-unairderien.vercel.app](https://echochamber-unairderien.vercel.app)**
+
+---
+
 ## Architecture & Design Decisions
 
 ### Technology Stack
