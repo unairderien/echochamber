@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, viewport-fit=cover"
+        />
+        <title>EchoChamber</title>
+        <link rel="stylesheet" href="./src/style.css" />
+    </head>
+    <body>
+        <div id="app">
+            <div id="unlock-overlay" class="overlay">
+                <div class="overlay__inner">
+                    <p class="overlay__eyebrow">EchoChamber</p>
+                    <h1 class="overlay__title">
+                        An ambient mixer for focus, sleep, and stillness.
+                    </h1>
+                    <button id="enter-btn" class="btn-primary" type="button">
+                        Enter Soundscape
+                    </button>
+                    <p class="overlay__hint">
+                        Audio starts only after you interact, per browser
+                        policy.
+                    </p>
+                </div>
+            </div>
+
+            <header class="app-header">
+                <div class="app-header__brand">ECHOCHAMBER</div>
+                <div class="app-header__stats">
+                    <div class="stat">
+                        <span class="stat__label">Master</span>
+                        <span class="stat__value" id="db-readout">−∞ dB</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__label">Active</span>
+                        <span class="stat__value" id="active-readout"
+                            >0 / 5</span
+                        >
+                    </div>
+                    <div class="stat">
+                        <span class="stat__label">Session</span>
+                        <span class="stat__value" id="time-readout">00:00</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="app-main">
+                <section
+                    class="tracks-panel"
+                    id="tracks-panel"
+                    aria-label="Sound tracks"
+                ></section>
+
+                <aside class="visualizer-panel">
+                    <div class="visualizer-frame">
+                        <canvas id="visualizer-canvas"></canvas>
+                    </div>
+                    <div
+                        class="master-panel"
+                        id="master-panel"
+                        aria-label="Master effects"
+                    ></div>
+                </aside>
+            </main>
+
+            <div
+                id="toast-container"
+                class="toast-container"
+                aria-live="polite"
+            ></div>
+        </div>
+
+        <script type="module" src="./src/scripts/app.js"></script>
+    </body>
+</html>
